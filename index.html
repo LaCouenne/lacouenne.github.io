@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mes quiz et applis</title>
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f7f1ea,#16181f);--card:light-dark(#ffffff,#21242e);--ink:light-dark(#22252f,#f1ece4);
+--mute:light-dark(#686c7a,#a5a8b6);--line:light-dark(#e8ddd1,#323644)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:40px 18px 56px}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.1;margin:0 0 8px;letter-spacing:-.01em}
+.lead{color:var(--mute);margin:0 0 28px;font-size:17px}
+h2{font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin:30px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+a.card{display:flex;gap:14px;align-items:flex-start;text-decoration:none;color:inherit;background:var(--card);
+border:1px solid var(--line);border-left:6px solid var(--c);border-radius:18px;padding:18px;
+transition:transform .15s,box-shadow .15s}
+a.card:hover{transform:translateY(-2px);box-shadow:0 12px 24px -16px var(--c)}
+a.card:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+.ic{flex:none;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:28px;
+background:color-mix(in srgb,var(--c) 18%,transparent)}
+.t{font-weight:700;font-size:18px;margin:0 0 2px}
+.d{color:var(--mute);font-size:14px;margin:0}
+.go{display:inline-block;margin-top:8px;font-weight:700;font-size:14px;color:var(--c)}
+footer{color:var(--mute);font-size:13px;margin-top:40px;text-align:center}
+@media(prefers-reduced-motion:reduce){a.card{transition:none}a.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Mes quiz et applis</h1>
+  <p class="lead">Choisis un quiz ou une appli. Tout fonctionne dans le navigateur, sans compte.</p>
+
+  <h2>Quiz</h2>
+  <div class="grid">
+    <a class="card" style="--c:#e0675a" href="quiz/quizNoel2026.html">
+      <span class="ic" aria-hidden="true">🎄</span>
+      <span><p class="t">Le grand quiz de Noël</p><p class="d">Histoire, traditions du monde et gourmandises : 10 questions par partie.</p><span class="go">Jouer →</span></span>
+    </a>
+    <a class="card" style="--c:#f29e5c" href="quiz/quizBasket.html">
+      <span class="ic" aria-hidden="true">🏀</span>
+      <span><p class="t">Quiz basket</p><p class="d">NBA, Europe, règles et techniques : 10 questions tirées parmi 100.</p><span class="go">Jouer →</span></span>
+    </a>
+  </div>
+
+  <h2>Applis</h2>
+  <div class="grid">
+    <a class="card" style="--c:#4f9d8a" href="CalculMental/calcul-mental-capybara.html">
+      <span class="ic" aria-hidden="true">🧮</span>
+      <span><p class="t">Calcul mental avec le capybara</p><p class="d">Entraînement au calcul mental, avec profils et progression.</p><span class="go">Ouvrir →</span></span>
+    </a>
+    <a class="card" style="--c:#1f8a7d" href="Cocktail/MonBarCocktails.html">
+      <span class="ic" aria-hidden="true">🍹</span>
+      <span><p class="t">Mon bar à cocktails</p><p class="d">Coche tes ingrédients et découvre les cocktails que tu peux préparer.</p><span class="go">Ouvrir →</span></span>
+    </a>
+  </div>
+
+  <footer>Les quiz enregistrent le pseudo, le score et les réponses de chaque partie.</footer>
+</div>
+</body>
+</html>
